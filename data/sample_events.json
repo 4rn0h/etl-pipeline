@@ -1,0 +1,32 @@
+[
+  {
+    "event_id": "evt_1a2b3c4d",
+    "user_id": "user_1234",
+    "event_type": "purchase",
+    "event_timestamp": "2024-01-15T10:30:00",
+    "amount": 99.99,
+    "currency": "USD",
+    "device_type": "mobile",
+    "location": "US",
+    "ip_address": "192.168.1.1",
+    "user_agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 14_0 like Mac OS X)",
+    "session_id": "session_a1b2c3d4",
+    "page_url": "https://example.com/checkout",
+    "referrer": "https://example.com/cart"
+  },
+  {
+    "event_id": "evt_5e6f7g8h",
+    "user_id": "user_5678",
+    "event_type": "login",
+    "event_timestamp": "2024-01-15T11:15:00",
+    "amount": null,
+    "currency": null,
+    "device_type": "desktop",
+    "location": "UK",
+    "ip_address": "192.168.1.2",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
+    "session_id": "session_e5f6g7h8",
+    "page_url": "https://example.com/login",
+    "referrer": null
+  }
+]

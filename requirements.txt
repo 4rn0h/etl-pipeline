@@ -1,0 +1,58 @@
+# Core Data Processing
+apache-airflow
+pyspark
+pandas
+numpy
+pyarrow
+
+# Database & Storage
+boto3
+psycopg2-binary
+pymongo
+redis
+kafka-python
+
+# Workflow & Orchestration
+prefect
+celery
+
+# Monitoring & Logging
+prometheus-client
+grafana-api
+elasticsearch
+structlog
+
+# Utilities
+python-dotenv
+pyyaml
+click
+jsonschema
+
+# Testing
+pytest
+pytest-mock
+pytest-cov
+
+# Dev Tools
+black
+flake8
+mypy
+pre-commit
+
+faker
+sqlalchemy
+alembic
+
+boto3
+botocore
+s3fs
+
+
+# Monitoring and Logging
+psutil
+structlog
+python-json-logger
+python-dotenv
+
+# Configuration
+pyyaml

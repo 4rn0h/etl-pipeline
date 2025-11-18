@@ -1,0 +1,45 @@
+environment: "development"
+logging:
+  level: "INFO"
+  file: "logs/pipeline.log"
+
+data_sources:
+  s3:
+    bucket: "dev-data-bucket"
+    region: "us-east-1"
+  kafka:
+    bootstrap_servers: ["localhost:9092"]
+    topic: "raw-data"
+
+processing:
+  batch_size: 10000
+  max_workers: 4
+  chunk_size: "100MB"
+
+storage:
+  database:
+    url: "postgresql://user:pass@localhost:5432/etl_db"
+  redis:
+    host: "localhost"
+    port: 6379
+
+monitoring:
+  prometheus_port: 9090
+  metrics_path: "/metrics"
+
+kafka:
+  bootstrap_servers: ["localhost:9092"]
+  topics:
+    extraction_events: "etl_extraction_events"
+    processing_events: "etl_processing_events"
+    loading_events: "etl_loading_events"
+    raw_events: "raw_events"
+
+aws:
+  access_key_id: "your_access_key"
+  secret_access_key: "your_secret_key"
+  region: "us-east-1"
+  s3:
+    raw_bucket: "etl-raw-data"
+    processed_bucket: "etl-processed-data"
+    archive_bucket: "etl-archive"
